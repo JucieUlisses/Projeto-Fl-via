@@ -1,0 +1,126 @@
+/* Estilos globais para o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Ocupa a altura total da viewport */
+    margin: 0;
+}
+
+/* Estilo para o contêiner principal */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px; /* Largura máxima do contêiner */
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Estilo para cada grupo de formulário (label + input) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block; /* Garante que o rótulo ocupe a linha inteira */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Garante que padding e border não aumentem a largura total */
+}
+
+/* Estilos para os botões do formulário e de ações */
+.buttons, .actions {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.buttons button, .actions button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    flex-grow: 1; /* Faz os botões ocuparem o espaço disponível */
+}
+
+/* Cores específicas para cada botão */
+#registerBtn { background-color: #28a745; } /* Verde para cadastrar */
+#editBtn { background-color: #ffc107; color: #333; } /* Amarelo para editar */
+#clearFormBtn { background-color: #6c757d; } /* Cinza para limpar */
+#searchBtn { background-color: #007bff; } /* Azul para pesquisar */
+#toggleListBtn { background-color: #17a2b8; } /* Ciano para mostrar/ocultar */
+#deleteBtn { background-color: #dc3545; margin-left: 10px; } /* Vermelho para excluir */
+
+/* Efeito de hover nos botões */
+.buttons button:hover, .actions button:hover {
+    opacity: 0.9;
+}
+
+/* Classe utilitária para ocultar elementos */
+.hidden {
+    display: none !important;
+}
+
+button{
+    background-color: aqua;
+    color: black;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+/* Estilo para o contêiner da lista de clientes */
+#customerListContainer {
+    margin-top: 30px;
+    border-top: 2px solid #eee;
+    padding-top: 20px;
+}
+
+#customerList {
+    list-style-type: none; /* Remove os marcadores de lista */
+    padding: 0;
+}
+
+#customerList li {
+    background-color: #fafafa;
+    border: 1px solid #e9e9e9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between; /* Espaço entre o conteúdo e os botões */
+    align-items: center;
+}
+
+.customer-info {
+    flex-grow: 1;
+}
+
+.customer-actions button {
+    margin-left: 5px;
+    padding: 8px 12px;
+}
+
+#searchBar {
+    flex-grow: 1;
+}
